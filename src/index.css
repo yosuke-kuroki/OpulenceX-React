@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
+
+@layer base {
+  :root {
+    /* Opulent Platinum Theme - Sleek & Futuristic */
+    --background: 0 0% 0%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 15% 15%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 15% 15%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 210 20% 80%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 210 15% 25%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 210 15% 20%;
+    --muted-foreground: 210 20% 70%;
+
+    --accent: 210 20% 80%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 80%;
+    --input: 210 15% 25%;
+    --ring: 210 20% 80%;
+
+    --radius: 0.75rem;
+
+    /* Gemstone Palette */
+    --platinum: 210 20% 80%;
+    --platinum-dark: 210 15% 60%;
+    --platinum-light: 210 20% 90%;
+    --gold: 43 96% 56%;
+    --silver: 210 20% 70%;
+    --emerald: 160 84% 39%;
+    --sapphire: 221 83% 53%;
+    --ruby: 0 84% 60%;
+    --diamond: 200 100% 80%;
+    --amethyst: 270 50% 65%;
+    --pink-spinel: 345 95% 75%;
+
+    /* Luxury Gradients */
+    --platinum-gradient: linear-gradient(135deg, hsl(210 20% 80%), hsl(210 15% 60%));
+    --luxury-gradient: linear-gradient(135deg, hsl(0 0% 0%), hsl(210 15% 15%), hsl(210 20% 80% / 0.1));
+    --gemstone-gradient: linear-gradient(135deg, hsl(221 83% 53%), hsl(160 84% 39%), hsl(0 84% 60%));
+    --shadow-platinum: 0 25px 50px -12px hsl(210 20% 80% / 0.15);
+    --glow-platinum: 0 0 30px hsl(210 20% 80% / 0.2);
+    --glass-dark: hsla(210, 15%, 15%, 0.8);
+    --glass-border: hsla(210, 20%, 80%, 0.15);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Enhanced dark mode with platinum theme */
+    --background: 0 0% 0%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 15% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 15% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 210 20% 85%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 210 15% 22%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 210 15% 18%;
+    --muted-foreground: 210 20% 75%;
+
+    --accent: 210 20% 85%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 62% 35%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 85%;
+    --input: 210 15% 22%;
+    --ring: 210 20% 85%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-modern;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-modern;
+  }
+
+  /* Typography Scale */
+  .text-display {
+    @apply font-modern text-6xl lg:text-7xl font-bold leading-tight;
+  }
+
+  .text-headline {
+    @apply font-modern text-3xl lg:text-4xl font-bold leading-tight;
+  }
+
+  .text-title {
+    @apply font-modern text-xl lg:text-2xl font-semibold leading-snug;
+  }
+
+  .text-subtitle {
+    @apply font-modern text-lg font-medium leading-relaxed;
+  }
+
+  .text-body {
+    @apply font-modern text-base leading-relaxed;
+  }
+
+  .text-caption {
+    @apply font-modern text-sm leading-normal;
+  }
+
+  .text-overline {
+    @apply font-modern text-xs font-medium uppercase tracking-wider leading-none;
+  }
+}
